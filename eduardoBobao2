@@ -1,0 +1,6 @@
+<?php
+$livro = file_get_contents("https://raw.githubusercontent.com/jeffersonchaves/txtbooks/refs/heads/master/alice_pt_br.txt");
+
+print("O livor tem: ". strlen($livro) / 1024 . " kilobytes\n\n");
+print("O livor tem: ". strlen($livro) / 1024 . " caracteres\n\n");
+print("O livro tem: " . str);
