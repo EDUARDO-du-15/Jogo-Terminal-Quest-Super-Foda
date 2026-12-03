@@ -1,0 +1,14 @@
+<?php
+
+$nome = readline("Insira seu nome: ");
+$nomeNoSpace = str_replace(" ", "", $nome);
+
+echo "\nO seu nome possui " . mb_strlen($nomeNoSpace) . " caracteres";
+echo "\nMaiúsculo: " . strtoupper($nome);
+echo "\nMinúsculo: " . strtolower($nome);
+
+$nomeExplodido = explode(" ", $nome);
+
+echo "\n$nomeExplodido[0]\n";
+
+echo (str_replace("a", "@", $nome));
